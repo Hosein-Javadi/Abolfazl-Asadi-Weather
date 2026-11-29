@@ -1,0 +1,8 @@
+{
+  "name": "abolfazl-asadi-weather",
+  "compatibility_date": "2026-11-29",
+  "assets": {
+    "directory": "./build/web",
+    "not_found_handling": "single-page-application"
+  }
+}
