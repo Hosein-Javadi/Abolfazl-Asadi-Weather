@@ -1,0 +1,52 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "id": "flutter_application_flutter_application_1_cloudflare_build",
+      "label": "cloudflare-build.sh",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "cloudflare-build.sh",
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "norm_label": "cloudflare-build.sh",
+      "source_file": "flutter_application/flutter_application_1/cloudflare-build.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "flutter_application_flutter_application_1_cloudflare_build_sh__entry",
+      "label": "cloudflare-build.sh script",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "cloudflare-build.sh",
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "norm_label": "cloudflare-build.sh script",
+      "source_file": "flutter_application/flutter_application_1/cloudflare-build.sh",
+      "source_location": "L1"
+    }
+  ],
+  "links": [
+    {
+      "source": "flutter_application_flutter_application_1_cloudflare_build",
+      "target": "flutter_application_flutter_application_1_cloudflare_build_sh__entry",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "flutter_application/flutter_application_1/cloudflare-build.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "4cc81192a59f49e6a6c37dff4d1d2c05b9785ae1"
+}
